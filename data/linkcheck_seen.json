@@ -7,7 +7,7 @@
 "note": ""
 },
 "http://www.m-sekisan.co.jp/company/sustainability.php": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -20,8 +20,22 @@
 "final_url": "",
 "note": ""
 },
+"https://about.agr-urban.co.jp/policy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://adniss.jp/profile/corporate/idea.html": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://as-heim.com/policy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -41,8 +55,15 @@
 "final_url": "",
 "note": ""
 },
+"https://chukyoiyakuhin.co.jp/about/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://chuokatan.co.jp/corporate/philosophy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -50,6 +71,13 @@
 },
 "https://cleanup.jp/company/philosophy/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://corp.creal.jp/about-us/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -71,6 +99,34 @@
 },
 "https://corp.petgo.jp/corporate/vision/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://corp.rihga.co.jp/company/philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://corporate.murata.com/ja-jp/company/brand/philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://corporate.murata.com/ja-jp/company/business-strategy/vision2030": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://cover-corp.com/company": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -98,14 +154,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Y7SI": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100Y8BD": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -154,7 +210,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YCLQ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -182,7 +238,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YE7Y": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -238,14 +294,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YFHW": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YFJK": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -273,21 +329,21 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YG4D": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YG9D": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YGB2": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -329,14 +385,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YGML": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YGNI": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -364,7 +420,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YGW1": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -384,8 +440,15 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YH4U": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YH9O": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -426,6 +489,13 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHH0": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHHC": {
 "date": "2026-11-23",
 "status": "正常",
@@ -434,7 +504,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHI2": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -455,7 +525,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHJP": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHJQ": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -483,7 +560,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHLP": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -560,28 +637,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHX8": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHXJ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHXU": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHYH": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -595,7 +672,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHZN": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YHZP": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -630,14 +714,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI3F": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI3M": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -665,7 +749,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI4Q": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI51": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -686,7 +777,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI5P": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -713,6 +804,13 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI97": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YI9L": {
 "date": "2026-11-23",
 "status": "正常",
@@ -720,8 +818,15 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIB1": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIBJ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -729,6 +834,34 @@
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIC1": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YICQ": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIDC": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIDI": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIDL": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -742,35 +875,35 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIET": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIEY": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIGW": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIJ4": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIKA": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -791,7 +924,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIM7": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -804,8 +937,15 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIN7": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YINV": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -833,7 +973,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIQP": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -846,8 +986,22 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YITF": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YITM": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIV6": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -861,7 +1015,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIVR": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -917,7 +1071,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YIYE": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -931,7 +1085,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ0L": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -972,6 +1126,13 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ24": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ25": {
 "date": "2026-11-16",
 "status": "正常",
@@ -987,14 +1148,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ3C": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ3G": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1008,7 +1169,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ3W": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1029,7 +1190,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ4G": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ5D": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1043,14 +1211,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ5K": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ5N": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1064,28 +1232,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ7V": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ86": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ8A": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ8C": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1099,7 +1267,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJ8P": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1113,7 +1281,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJAK": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1134,14 +1302,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJCG": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJCU": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1162,28 +1330,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJDP": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJDZ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJEK": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJEU": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1197,14 +1365,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJF9": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJFT": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1217,8 +1385,15 @@
 "final_url": "",
 "note": ""
 },
+"https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJGX": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJH1": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1253,7 +1428,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJJP": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1267,7 +1442,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJKO": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1281,7 +1456,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJL5": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1302,7 +1477,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJLT": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1316,14 +1491,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJMF": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJMI": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1358,7 +1533,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJP6": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1386,21 +1561,21 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJQ2": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJQ7": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJQM": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1414,7 +1589,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJQU": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1428,7 +1603,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJT1": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1449,21 +1624,21 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJU6": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJUC": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJUI": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1484,14 +1659,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJVJ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJVQ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1505,14 +1680,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJYC": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJYE": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1526,7 +1701,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJYT": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1540,21 +1715,21 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJYW": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJZ0": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJZ1": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1575,28 +1750,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YJZD": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK07": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK09": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK0D": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1624,21 +1799,21 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK0W": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK0Y": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK16": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1652,28 +1827,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK1Z": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK22": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK25": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK2G": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1687,14 +1862,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK2R": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK39": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1715,14 +1890,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK40": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK4A": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1736,7 +1911,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK4R": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1750,7 +1925,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK5N": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1764,28 +1939,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK5Y": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK61": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK6H": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK73": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1806,28 +1981,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK7Q": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK7V": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK86": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK8I": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1841,7 +2016,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK99": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1855,14 +2030,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK9N": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YK9X": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1876,14 +2051,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKAR": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKAV": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1911,7 +2086,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKCI": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -1932,63 +2107,63 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKCU": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKCW": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKD9": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKDC": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKDZ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKE5": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKE7": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKEL": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKEP": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2002,7 +2177,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKG2": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2023,7 +2198,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKGU": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2037,28 +2212,28 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKHR": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKHZ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKI6": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKIG": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2086,7 +2261,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKK9": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2107,42 +2282,42 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKL4": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKM3": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKMH": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKNJ": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKNO": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKOI": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2156,7 +2331,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKON": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2184,7 +2359,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKPV": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2212,14 +2387,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKQN": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKQY": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2254,7 +2429,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKU0": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2268,7 +2443,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKV1": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2282,7 +2457,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKVK": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2296,14 +2471,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKWG": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKWY": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2324,14 +2499,14 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YKYA": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YL02": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2345,7 +2520,7 @@
 "note": ""
 },
 "https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100YL24": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2806,8 +2981,15 @@
 "final_url": "",
 "note": ""
 },
+"https://faithnetwork.co.jp/company/": {
+"date": "2026-11-30",
+"status": "拒否",
+"http_status": 403,
+"final_url": "",
+"note": "自動アクセスを断られました（壊れているとは限りません）"
+},
 "https://hd.sanix.jp/company/about": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2815,6 +2997,48 @@
 },
 "https://hirotaghd.com/company/idea/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://holdings.fujifilm.com/ja/about/commitment": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://hs-hd.co.jp/philosophy": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
+"final_url": "",
+"note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://i-globalsociety.com/news/purpose_article/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://i-globalsociety.com/vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://ikka-holdings.co.jp/company/?tab=tab2": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://inest-inc.co.jp/identity": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2841,8 +3065,22 @@
 "final_url": "",
 "note": ""
 },
+"https://itsumo365.co.jp/company/corporate.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://izu-sr.co.jp/company#philosophy": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://jp.medialinks.com/company-overview/management-philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2870,11 +3108,11 @@
 "note": ""
 },
 "https://kusurinomadoguchi.co.jp/": {
-"date": "2026-11-23",
-"status": "拒否",
-"http_status": 403,
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
 "final_url": "",
-"note": "自動アクセスを断られました（壊れているとは限りません）"
+"note": ""
 },
 "https://landix.jp/company/": {
 "date": "2026-11-23",
@@ -2883,15 +3121,36 @@
 "final_url": "",
 "note": ""
 },
+"https://ligua.jp/purpose/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://muscatgroup.co.jp/company/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://nittoku.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://nulab.com/ja/about/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://phoenixbio.co.jp/company/index.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2919,14 +3178,14 @@
 "note": ""
 },
 "https://snbl.com/about/management-philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://snbl.com/about/management/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2948,6 +3207,13 @@
 },
 "https://tbk-jp.com/company/tbkway/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://tensho-plastic.co.jp/company/about-vision/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -2981,6 +3247,20 @@
 "final_url": "",
 "note": ""
 },
+"https://watanabesato.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://watanabesato.co.jp/company/purpose/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.aa-material.co.jp/company/": {
 "date": "2026-11-23",
 "status": "正常",
@@ -2989,7 +3269,7 @@
 "note": ""
 },
 "https://www.ad-hzm.co.jp/corporate/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3003,18 +3283,46 @@
 "note": ""
 },
 "https://www.ahresty.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.aichidenki.jp/about/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.airman.co.jp/company/rinen.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.aiskk.co.jp/corporate/policy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.aizawa-group.jp/company/pvv.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.amano.co.jp/corp/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.anrakutei.co.jp/company.html": {
 "date": "2026-11-23",
@@ -3024,7 +3332,7 @@
 "note": ""
 },
 "https://www.armg.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3036,6 +3344,20 @@
 "http_status": 200,
 "final_url": "",
 "note": ""
+},
+"https://www.as-partners.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.asagami.co.jp/company/guideline/": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
+"final_url": "",
+"note": "応答がありません（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.asahi-concrete.co.jp/company/message/": {
 "date": "2026-11-23",
@@ -3051,6 +3373,13 @@
 "final_url": "",
 "note": ""
 },
+"https://www.asahi-kasei.com/jp/company/vision": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.asahi-rubber.co.jp/about/philosophy": {
 "date": "2026-11-16",
 "status": "正常",
@@ -3060,6 +3389,27 @@
 },
 "https://www.asahi-rubber.co.jp/sustainability/vision2030": {
 "date": "2026-11-16",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.asahikogyosha.co.jp/company/idea/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.asahikogyosha.co.jp/wp-content/uploads/2025/09/report2025_17.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.asgent.co.jp/company/management-philosophy.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3080,7 +3430,14 @@
 "note": ""
 },
 "https://www.aubex.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.avaldata.co.jp/company/philosophy": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3088,6 +3445,13 @@
 },
 "https://www.awapaper.co.jp/company/policy/principle/": {
 "date": "2026-11-16",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.bstem.co.jp/about/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3121,6 +3485,13 @@
 "final_url": "",
 "note": ""
 },
+"https://www.carlit.co.jp/corporate/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.carmate.co.jp/company/": {
 "date": "2026-11-23",
 "status": "正常",
@@ -3135,8 +3506,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.castrico.co.jp/company/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.cbon.co.jp/company/philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.celm.co.jp/company/purpose/": {
 "date": "2026-11-16",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.century21japan.co.jp/company/policy.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3170,12 +3562,26 @@
 "final_url": "",
 "note": ""
 },
+"https://www.circlace.com/about": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.ckk-chugoku.co.jp/kaisha/rinen/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.cksanetu.co.jp/company/message": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.cm-one.jp/company/mission/": {
 "date": "2026-11-23",
@@ -3198,8 +3604,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.cosmo-energy.co.jp/ja/company/vision.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.cuc-jpn.com/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.cuorips.co.jp/aboutus": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3226,8 +3646,15 @@
 "final_url": "",
 "note": ""
 },
+"https://www.daiko-xtech.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.daikokuyajp.com/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3241,14 +3668,14 @@
 "note": ""
 },
 "https://www.daisue.co.jp/sustainability/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.daitochemix.co.jp/company/message.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
@@ -3268,6 +3695,20 @@
 "final_url": "",
 "note": ""
 },
+"https://www.delta-flypharma.co.jp/ir/management/business": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.dm-s.co.jp/company/purpose/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.dmw.co.jp/company/idea.html": {
 "date": "2026-11-16",
 "status": "正常",
@@ -3275,22 +3716,43 @@
 "final_url": "",
 "note": ""
 },
+"https://www.dynamic-maps.co.jp/company/vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.e-yamaki.co.jp/company/profile.php": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.eidaikako.co.jp/mission/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.erex.co.jp/company/concept/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.exeo.co.jp/company/purpose/index.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.fabrica-hd.co.jp/company/philosophy": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3311,7 +3773,7 @@
 "note": ""
 },
 "https://www.fjnext-hd.co.jp/corporate/corporate_idea.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3324,15 +3786,36 @@
 "final_url": "",
 "note": ""
 },
+"https://www.fmltd.co.jp/corporate/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.fonfun.co.jp/company/mission/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.forvaltel.co.jp/news/images/ESGReport2026.pdf": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
+"final_url": "",
+"note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.foster.co.jp/about/vision/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.frutafruta.com/frutafruta/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3366,6 +3849,13 @@
 "final_url": "",
 "note": ""
 },
+"https://www.fujikuracomposites.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.fujimediahd.co.jp/ir/pdf/groupvision2026-2030_Ver1.pdf": {
 "date": "2026-11-23",
 "status": "正常",
@@ -3381,7 +3871,7 @@
 "note": ""
 },
 "https://www.fujitacorp.co.jp/main/irinfotop/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3395,11 +3885,39 @@
 "note": ""
 },
 "https://www.furukawa.co.jp/purpose/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "移転",
 "http_status": 200,
 "final_url": "https://www.furukawaelectric.com/purpose/",
 "note": "開き先のドメインが変わっています"
+},
+"https://www.furukawakk.co.jp/corporate/vision.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.g-tekt.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.galilei-holdings.co.jp/about/philosophy/index.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.galilei-holdings.co.jp/about/purpose/index.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.gas-daimaru.co.jp/company/kigyourinen.html": {
 "date": "2026-11-23",
@@ -3409,7 +3927,7 @@
 "note": ""
 },
 "https://www.geechs.com/about/geechs-cycle/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3423,21 +3941,49 @@
 "note": ""
 },
 "https://www.geomatec.co.jp/who-we-are/company-philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.glome-holdings.com/company/ourcsr.php": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.gnext.co.jp/company/vision/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.grandy.co.jp/company/philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.gsx.co.jp/about/": {
+"date": "2026-11-30",
+"status": "拒否",
+"http_status": 403,
+"final_url": "",
+"note": "自動アクセスを断られました（壊れているとは限りません）"
+},
+"https://www.gunze.co.jp/corporate/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.hagoromofoods.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3458,21 +4004,21 @@
 "note": ""
 },
 "https://www.harima.co.jp/company/philosophy01.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.heiwa-net.co.jp/ir/management/vision.html": {
-"date": "2026-11-23",
-"status": "要確認",
-"http_status": null,
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
 "final_url": "",
-"note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+"note": ""
 },
 "https://www.hewtech.co.jp/company/vision.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3487,6 +4033,13 @@
 },
 "https://www.hiroden.co.jp/company/outline/management.html": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.hirose.com/corporate/ja/about/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3507,7 +4060,14 @@
 "note": ""
 },
 "https://www.hokuetsucorp.com/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.holdings.toppan.com/ja/group/purpose.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3520,8 +4080,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.hosi.co.jp/about/management/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.hosiden.com/dcms_media/other/tougouhoukokusyo2026_etsuran.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.hyojito.co.jp/corporate/philosophy/": {
 "date": "2026-11-16",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.hyoki.co.jp/corporate/company/index.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3535,18 +4116,88 @@
 "note": ""
 },
 "https://www.infcurion.com/company/mission/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.innotech.co.jp/corporate/rinen/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.isamu.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.iskweb.co.jp/company/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.iwabuchi.co.jp/company/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.iwakipumps.jp/corporate/policy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.iwatsukaseika.co.jp/about/company/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.j-rietec.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.janis-kogyo.co.jp/aboutus/vision.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.jast.jp/corporate/jast-vision-2035/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.jcu-i.com/about_us/behavior_standards/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.jcu-i.com/sustainability/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.jem-net.co.jp/profile/msg": {
 "date": "2026-11-23",
@@ -3555,8 +4206,15 @@
 "final_url": "",
 "note": ""
 },
+"https://www.jmdc.co.jp/mission/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.jot.co.jp/company/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
@@ -3570,7 +4228,14 @@
 "note": ""
 },
 "https://www.jp.nikon.com/company/corporate/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.jpower.co.jp/company_info/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3583,29 +4248,36 @@
 "final_url": "",
 "note": ""
 },
-"https://www.kajima.co.jp/prof/vision/": {
-"date": "2026-11-23",
-"status": "拒否",
-"http_status": 403,
+"https://www.justsystems.com/jp/corporate/philosophy.html": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
 "final_url": "",
-"note": "自動アクセスを断られました（壊れているとは限りません）"
+"note": "つながりません（[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.kajima.co.jp/prof/vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.kajitech.com/corp/corp-pre/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.kakoki.co.jp/company/philosophy/index.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.kamigumi.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3640,14 +4312,14 @@
 "note": ""
 },
 "https://www.kddi.com/vision/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.kds.info/investors/management-policy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3668,14 +4340,21 @@
 "note": ""
 },
 "https://www.kepco.co.jp/corporate/policy/philosophy/index.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "拒否",
 "http_status": 403,
 "final_url": "",
 "note": "自動アクセスを断られました（壊れているとは限りません）"
 },
 "https://www.keycoffee.co.jp/company/policy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.keyware.co.jp/about/rinen.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3717,7 +4396,21 @@
 "note": ""
 },
 "https://www.koeichem.com/company/president.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.koito.co.jp/corp/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.koito.co.jp/vision/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3730,29 +4423,36 @@
 "final_url": "",
 "note": ""
 },
+"https://www.komeri.bit.or.jp/company/aboutus/index.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.ksk.co.jp/company/aisatu/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "拒否",
 "http_status": 403,
 "final_url": "",
 "note": "自動アクセスを断られました（壊れているとは限りません）"
 },
 "https://www.ksk.co.jp/sustainability/credo/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "拒否",
 "http_status": 403,
 "final_url": "",
 "note": "自動アクセスを断られました（壊れているとは限りません）"
 },
 "https://www.kumagaigumi.co.jp/company/groupvision.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.kumagaigumi.co.jp/company/vision.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3766,7 +4466,7 @@
 "note": ""
 },
 "https://www.kuwazawa-hd.co.jp/company/concept/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3780,7 +4480,7 @@
 "note": ""
 },
 "https://www.kyoritsu-hd.co.jp/company/future/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3794,14 +4494,14 @@
 "note": ""
 },
 "https://www.kyosha.co.jp/about/manage_policy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.kyowa-nissei.co.jp/corporate/vision/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3850,11 +4550,18 @@
 "note": ""
 },
 "https://www.mars-ghd.co.jp/company-vision.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.marubun.co.jp/corporate/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.maruo-cal.co.jp/company/philosophy/": {
 "date": "2026-11-23",
@@ -3864,7 +4571,14 @@
 "note": ""
 },
 "https://www.maruzenshowa.co.jp/corporate/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.maxell.co.jp/corporate/vision.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3877,8 +4591,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.medikit.co.jp/corporate/philosophy.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.meeq.com/about-meeq/vision": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.megachips.co.jp/company/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3891,6 +4619,13 @@
 "final_url": "",
 "note": ""
 },
+"https://www.meiji-group.com/corporate/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.meiji-kikai.co.jp/company/philosophy.html": {
 "date": "2026-11-23",
 "status": "正常",
@@ -3898,8 +4633,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.meiji.com/corporate/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.meiji.com/corporate/vision2026/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.meijidenki.co.jp/ja/company/philosophy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3912,15 +4661,43 @@
 "final_url": "",
 "note": ""
 },
+"https://www.meito-abc.co.jp/corporate/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.meiwajisyo.co.jp/corp/company/vision/": {
+"date": "2026-11-30",
+"status": "拒否",
+"http_status": 403,
+"final_url": "",
+"note": "自動アクセスを断られました（壊れているとは限りません）"
+},
+"https://www.meiwajisyo.co.jp/corp/sustainability/imgs/pdf/page2025.pdf": {
+"date": "2026-11-30",
+"status": "拒否",
+"http_status": 403,
+"final_url": "",
+"note": "自動アクセスを断られました（壊れているとは限りません）"
+},
+"https://www.meiwasangyo.co.jp/about/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.menicon.co.jp/company/philosophy/slogan/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.mes.co.jp/company/concept/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3935,6 +4712,13 @@
 },
 "https://www.minato.co.jp/corporate/vision/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.minebeamitsumi.com/corp/company/aboutus/policy/index.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -3968,6 +4752,20 @@
 "final_url": "",
 "note": ""
 },
+"https://www.mitsui-kinzoku.com/company/c_idea/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.mitsuifudosan.co.jp/corporate/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.miyaji-eng.com/corporate/policy.html": {
 "date": "2026-11-23",
 "status": "正常",
@@ -3983,14 +4781,14 @@
 "note": ""
 },
 "https://www.mochida.co.jp/company/philosophy/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.mochida.co.jp/company/strategy/vision/index.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
@@ -4010,8 +4808,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.morinagamilk.co.jp/corporate/vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.mpm.co.jp/news/pdf/2026/20260529-1.pdf": {
 "date": "2026-11-16",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.mufg.jp/profile/brand/about/index.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4039,7 +4851,7 @@
 "note": ""
 },
 "https://www.nacoo.com/corporate/philosophy/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
@@ -4053,7 +4865,7 @@
 "note": ""
 },
 "https://www.nagahori.co.jp/corporate/message/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4067,14 +4879,14 @@
 "note": ""
 },
 "https://www.nagoya-chusui.co.jp/company": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.naikaizosen.co.jp/company/about_naikai/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4087,22 +4899,36 @@
 "final_url": "",
 "note": ""
 },
+"https://www.nakayama-steel.co.jp/menu/about/philosophy.html": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
+"final_url": "",
+"note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
 "https://www.nanso.co.jp/about/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.nanso.co.jp/company/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.ncc-matsuo.co.jp/company/vision/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.ncic.co.jp/company/philosophy.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4117,6 +4943,27 @@
 },
 "https://www.nex-tone.co.jp/company/about.html": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nfhd.co.jp/jp/about/vision.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nice.co.jp/corporate/policy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nice.co.jp/corporate/vision/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4144,7 +4991,7 @@
 "note": ""
 },
 "https://www.nichu.co.jp/company/philosophy": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4179,11 +5026,11 @@
 "note": ""
 },
 "https://www.nippi-inc.co.jp/company/philosophy/": {
-"date": "2026-11-16",
-"status": "正常",
-"http_status": 200,
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": 503,
 "final_url": "",
-"note": ""
+"note": "サーバーの不具合（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.nippon-grande.co.jp/corporate-philosophy/": {
 "date": "2026-11-16",
@@ -4193,7 +5040,14 @@
 "note": ""
 },
 "https://www.nippon-soda.co.jp/sustainability/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nipponchuzo.co.jp/company/rinen/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4214,14 +5068,14 @@
 "note": ""
 },
 "https://www.nipponpapergroup.com/about/charter/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.nipro.co.jp/corporate/mission-vision-value/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4235,7 +5089,7 @@
 "note": ""
 },
 "https://www.niterragroup.com/corporate/goals/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4248,15 +5102,36 @@
 "final_url": "",
 "note": ""
 },
+"https://www.nitorihd.co.jp/division/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nitorihd.co.jp/ir/items/11f55ad0bfe4f782589a24d355d107cd.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nitorihd.co.jp/ir/items/6e26a9125a11638923648de083f595da.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.nittan.co.jp/company/b_policy/b_policy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.nittan.co.jp/purpose/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4269,29 +5144,64 @@
 "final_url": "",
 "note": ""
 },
+"https://www.nittetsukou.co.jp/about/managementplan/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nittetsukou.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nittobest.co.jp/company/aboutus.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nohmi.co.jp/about_nohmi/001.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.nohmi.co.jp/ir/management_policy/management_plan.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.nozawa-kobe.co.jp/corporate/corporate_01.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.nsg.co.jp/ja-jp/about-nsg/our-vision": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.ntl.co.jp/information/company/about/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.nyk.co.jp/about/philosophy.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
@@ -4304,8 +5214,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.ocm.co.jp/company.html#philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.oguraclutch.co.jp/corporatetinfo/corporate-basicpolicy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.ohbsn.com/holdings/ir/pdf/20260601.pdf": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4325,6 +5249,13 @@
 "final_url": "",
 "note": ""
 },
+"https://www.oisix.co.jp/investors/business/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.ojiholdings.co.jp/group/philosophy.html": {
 "date": "2026-11-23",
 "status": "正常",
@@ -4339,22 +5270,43 @@
 "final_url": "",
 "note": ""
 },
+"https://www.okayaelec.co.jp/company/greeting.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.okm-net.jp/management/purpose-and-philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.olc.co.jp/ja/company/philosophy.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.olc.co.jp/ja/ir/management/olc-way.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
 },
+"https://www.ooi.co.jp/company/management": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.opendoor.co.jp/company/index.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4396,28 +5348,63 @@
 "note": ""
 },
 "https://www.parker.co.jp/ja/corporate/management.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.parker.co.jp/ja/ir/vision2030.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.photomask.com/about/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.plathome.co.jp/company/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.polaris-holdings.com/corporate/mvv/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.primaham.co.jp/company/mission.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.qolhd.co.jp/company/philosophy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.qso.co.jp/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.qtes.co.jp/company/vision/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4430,8 +5417,50 @@
 "final_url": "",
 "note": ""
 },
+"https://www.rasaco.co.jp/company/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.remixpoint.co.jp/about-us": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.rengo.co.jp/company/policy.html": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.rikenkeiki.co.jp/company/vision": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.rikuden.co.jp/company/rinen.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.rikudenko.co.jp/company/rinen.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.rinko.co.jp/company/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4443,6 +5472,20 @@
 "http_status": 200,
 "final_url": "",
 "note": ""
+},
+"https://www.river-ele.co.jp/ja/company/about-river/": {
+"date": "2026-11-30",
+"status": "拒否",
+"http_status": 403,
+"final_url": "",
+"note": "自動アクセスを断られました（壊れているとは限りません）"
+},
+"https://www.river-ele.co.jp/ja/company/philosophy/": {
+"date": "2026-11-30",
+"status": "拒否",
+"http_status": 403,
+"final_url": "",
+"note": "自動アクセスを断られました（壊れているとは限りません）"
 },
 "https://www.rr-hds.co.jp/company/vision/": {
 "date": "2026-11-23",
@@ -4465,8 +5508,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.ryoden.co.jp/corporate/philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.ryoden.co.jp/corporate/pvv": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.s-renaissance.co.jp/about/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4480,11 +5537,25 @@
 "note": ""
 },
 "https://www.saibo.co.jp/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.saint-marc-hd.com/hd/company_info/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.sakai-chem.co.jp/jp/sustainability/mission_vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.sakainet.co.jp/ir/m_policy/concept.html": {
 "date": "2026-11-23",
@@ -4500,6 +5571,27 @@
 "final_url": "",
 "note": ""
 },
+"https://www.san-ai-obbli.com/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.sanken-ele.co.jp/corp/about_sanken/corp07.htm": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.sanken-ele.co.jp/corp/about_sanken/corp_rinen.htm": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.sankyu.co.jp/company/philosophy.html": {
 "date": "2026-11-16",
 "status": "正常",
@@ -4508,14 +5600,14 @@
 "note": ""
 },
 "https://www.sanoh.com/corporate/philosophy": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.sanyeicorp.com/company/visiton.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4549,6 +5641,13 @@
 "final_url": "",
 "note": ""
 },
+"https://www.saxa.co.jp/about/vision.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.sbils.co.jp/company/challenge/": {
 "date": "2026-11-23",
 "status": "正常",
@@ -4557,7 +5656,28 @@
 "note": ""
 },
 "https://www.scinex.co.jp/ir/management/vision-purpose/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.secom.co.jp/corporate/pdf/2040_VISION.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.secom.co.jp/corporate/vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.secom.co.jp/corporate/vision/youtei.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4565,6 +5685,13 @@
 },
 "https://www.secuavail.com/corporation/mission.html": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.seiko-co.com/company/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4606,7 +5733,14 @@
 "note": ""
 },
 "https://www.semitec.co.jp/corporate/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.serendip-c.com/company/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4614,6 +5748,20 @@
 },
 "https://www.shibusawa.co.jp/ir/management_policy/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.shikibo.co.jp/corporate/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.shikibo.co.jp/corporate/vision/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4641,7 +5789,7 @@
 "note": ""
 },
 "https://www.shinko-wire.co.jp/company/philosophy.html": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "移転",
 "http_status": 200,
 "final_url": "https://www.kobelco-wire.com/company/philosophy.html",
@@ -4675,8 +5823,15 @@
 "final_url": "",
 "note": ""
 },
+"https://www.showa-chemical.co.jp/company2.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.showashinku.co.jp/corporate/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4689,8 +5844,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.sig-group.co.jp/ir/management/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.sig-group.co.jp/recruit/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.sinfo-t.jp/company/sinfonia-way/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.skymark.co.jp/ja/company/philosophy.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4731,22 +5907,43 @@
 "final_url": "",
 "note": ""
 },
-"https://www.soc.co.jp/company/idea/": {
-"date": "2026-11-23",
-"status": "要確認",
-"http_status": 503,
+"https://www.so-netmedia.jp/about/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
 "final_url": "",
-"note": "サーバーの不具合（時間をおいて2回取り直しても同じでした）"
+"note": ""
+},
+"https://www.soc.co.jp/company/idea/": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
+"final_url": "",
+"note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.soc.co.jp/ir/socvision2035/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
-"http_status": 503,
+"http_status": null,
 "final_url": "",
-"note": "サーバーの不具合（時間をおいて2回取り直しても同じでした）"
+"note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）"
+},
+"https://www.socialwire.net/company/philosophy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
 },
 "https://www.sonocom.co.jp/ja/index/company/idea/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.sotetsu.co.jp/about/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4773,8 +5970,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.stanley-electric.com/jp/about/groupvision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.starts.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.starzen.co.jp/company/houshin.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.starzen.co.jp/ir/management_policy/strategy.html": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4782,6 +6000,20 @@
 },
 "https://www.stgroup.jp/message/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.succeed-corp.jp/about/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.sumitomo-rd.co.jp/corporate/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4809,7 +6041,7 @@
 "note": ""
 },
 "https://www.taihei-dengyo.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4823,7 +6055,7 @@
 "note": ""
 },
 "https://www.taiyokagaku.com/csr/management/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
@@ -4850,8 +6082,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.tanabeconsulting-group.com/about/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.tanabeconsulting-group.com/about/purpose/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.tbsholdings.co.jp/about/brand.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.teac.co.jp/jp/corporate/philosophy": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4859,6 +6112,13 @@
 },
 "https://www.technosmart.co.jp/philosophy/": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.tein.co.jp/investors/irrinen/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4872,7 +6132,7 @@
 "note": ""
 },
 "https://www.tepco.co.jp/about/ir/library/annual_report/pdf/202510tougou10-j.pdf": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "拒否",
 "http_status": 403,
 "final_url": "",
@@ -4886,14 +6146,14 @@
 "note": ""
 },
 "https://www.tfc.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.theatres.co.jp/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4907,7 +6167,14 @@
 "note": ""
 },
 "https://www.tktk.co.jp/company/vision/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.tm-nets.com/company/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4927,8 +6194,36 @@
 "final_url": "",
 "note": ""
 },
+"https://www.tocos-j.co.jp/jp/info/ide/ide.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.todakogyo.co.jp/company/philosophy.html": {
 "date": "2026-11-23",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.toei.co.jp/about/index.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.toei.co.jp/company/message/index.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.toenec.co.jp/company/policy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4983,8 +6278,50 @@
 "final_url": "",
 "note": ""
 },
+"https://www.tokyorope.co.jp/pdf/TSK_BB.pdf": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.tokyotekko.co.jp/ja/company/policy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.tokyu-fudosan-hd.co.jp/about/tokyuhd/idea/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.topy.co.jp/ja/company/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.toshibatec.co.jp/company/corporate/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.toso.co.jp/toso_info/ideo/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.tosoh.co.jp/company/idea/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -4997,22 +6334,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.truedata.co.jp/about": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.tsubaki.co.jp/ja/company/mission/": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "status": "要確認",
 "http_status": null,
 "final_url": "",
 "note": "応答がありません（時間をおいて2回取り直しても同じでした）"
 },
 "https://www.tsubakimoto.jp/company/tsubaki-spirit/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.tsukiji-uoichiba.co.jp/company/profile/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -5025,8 +6369,29 @@
 "final_url": "",
 "note": ""
 },
+"https://www.uchiyama-gr.jp/about/info/principle.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.uekigumi.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.uluru.biz/our_policy": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.unitika.co.jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -5053,6 +6418,34 @@
 "final_url": "",
 "note": ""
 },
+"https://www.varus.co.jp/company/philosophy.php": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.vega-c.com/company/vision/": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.vertex-grp.co.jp/ja/about.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.vtec.co.jp/ja/corporate/philosophy.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.wakachiku.co.jp/company/policy.html": {
 "date": "2026-11-23",
 "status": "正常",
@@ -5074,15 +6467,22 @@
 "final_url": "",
 "note": ""
 },
+"https://www.win-partners.co.jp/company/philosophy/": {
+"date": "2026-11-30",
+"status": "要確認",
+"http_status": null,
+"final_url": "",
+"note": "応答がありません（時間をおいて2回取り直しても同じでした）"
+},
 "https://www.xebio.co.jp/ja/company/policy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
 "note": ""
 },
 "https://www.xnet.co.jp/if/ceomes4.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -5097,6 +6497,13 @@
 },
 "https://www.yamaha.com/ja/vision/philosophy/": {
 "date": "2026-11-16",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
+"https://www.yamaichi.co.jp/aboutus/philosophy/": {
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -5131,7 +6538,7 @@
 "note": ""
 },
 "https://www.yomeishu.co.jp/company/philosophy.html": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
@@ -5165,8 +6572,15 @@
 "final_url": "",
 "note": ""
 },
+"https://www.yurtec.co.jp/comp/corp.html": {
+"date": "2026-11-30",
+"status": "正常",
+"http_status": 200,
+"final_url": "",
+"note": ""
+},
 "https://www.zensho.co.jp/jp/company/philosophy/": {
-"date": "2026-11-16",
+"date": "2026-11-30",
 "status": "正常",
 "http_status": 200,
 "final_url": "",
