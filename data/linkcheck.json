@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-11-30T12:17:50+09:00",
-  "words": 3570,
-  "urls": 945,
+  "checked_at": "2026-12-07T12:18:11+09:00",
+  "words": 4532,
+  "urls": 1165,
   "summary": {
-    "正常": 907,
+    "正常": 1120,
     "移転": 2,
-    "拒否": 10,
-    "要確認": 26
+    "拒否": 16,
+    "要確認": 27
   },
   "this_run": {
-    "checked": 467,
-    "planned": 467,
-    "minutes": 19.7
+    "checked": 550,
+    "planned": 550,
+    "minutes": 23.5
   },
   "unchecked": 0,
   "items": [
@@ -27,21 +27,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
-    },
-    {
-      "url": "https://www.nippi-inc.co.jp/company/philosophy/",
-      "company_ids": [
-        "C0191"
-      ],
-      "companies": [
-        "株式会社ニッピ"
-      ],
-      "status": "要確認",
-      "http_status": 503,
-      "final_url": "",
-      "note": "サーバーの不具合（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.nozawa-kobe.co.jp/corporate/corporate_01.html",
@@ -55,7 +41,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.olc.co.jp/ja/company/philosophy.html",
@@ -69,7 +55,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.olc.co.jp/ja/ir/management/olc-way.html",
@@ -83,7 +69,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.nacoo.com/corporate/philosophy/",
@@ -97,7 +83,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.airman.co.jp/company/rinen.html",
@@ -111,7 +97,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.jot.co.jp/company/",
@@ -125,7 +111,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.sanoh.com/corporate/philosophy",
@@ -139,7 +125,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.daitochemix.co.jp/company/message.html",
@@ -153,7 +139,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.jast.jp/corporate/jast-vision-2035/",
@@ -167,7 +153,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.ckk-chugoku.co.jp/kaisha/rinen/",
@@ -181,7 +167,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.nyk.co.jp/about/philosophy.html",
@@ -195,7 +181,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.mars-ghd.co.jp/company-vision.html",
@@ -209,7 +195,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.taiyokagaku.com/csr/management/",
@@ -223,7 +209,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.soc.co.jp/company/idea/",
@@ -237,7 +223,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.soc.co.jp/ir/socvision2035/",
@@ -251,7 +237,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.tsubaki.co.jp/ja/company/mission/",
@@ -265,7 +251,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.mochida.co.jp/company/philosophy/",
@@ -279,7 +265,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.mochida.co.jp/company/strategy/vision/index.html",
@@ -293,7 +279,7 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.nakayama-steel.co.jp/menu/about/philosophy.html",
@@ -307,7 +293,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.win-partners.co.jp/company/philosophy/",
@@ -321,7 +307,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.forvaltel.co.jp/news/images/ESGReport2026.pdf",
@@ -335,7 +321,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.asagami.co.jp/company/guideline/",
@@ -349,7 +335,7 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://hs-hd.co.jp/philosophy",
@@ -363,21 +349,49 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
-      "url": "https://www.justsystems.com/jp/corporate/philosophy.html",
+      "url": "https://www.molitec.co.jp/company/profile/",
       "company_ids": [
-        "C0797"
+        "C0884"
       ],
       "companies": [
-        "株式会社ジャストシステム"
+        "モリテックスチール株式会社"
       ],
       "status": "要確認",
       "http_status": null,
       "final_url": "",
-      "note": "つながりません（[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
-      "checked": "2026-11-30"
+      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.ivy.co.jp/company/philosophy.html",
+      "company_ids": [
+        "C0917"
+      ],
+      "companies": [
+        "株式会社アイビー化粧品"
+      ],
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "つながりません（[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1000)）（時間をおいて2回取り直しても同じでした）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://ecomic.jp/aboutus/philosophy/",
+      "company_ids": [
+        "C0922"
+      ],
+      "companies": [
+        "株式会社エコミック"
+      ],
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません（時間をおいて2回取り直しても同じでした）",
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.shinko-wire.co.jp/company/philosophy.html",
@@ -391,7 +405,7 @@
       "http_status": 200,
       "final_url": "https://www.kobelco-wire.com/company/philosophy.html",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.furukawa.co.jp/purpose/",
@@ -405,35 +419,21 @@
       "http_status": 200,
       "final_url": "https://www.furukawaelectric.com/purpose/",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
-      "url": "https://www.ksk.co.jp/company/aisatu/",
+      "url": "https://www.celm.co.jp/company/purpose/",
       "company_ids": [
-        "C0354"
+        "C0438"
       ],
       "companies": [
-        "株式会社ＫＳＫ"
+        "株式会社セルム"
       ],
       "status": "拒否",
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
-    },
-    {
-      "url": "https://www.ksk.co.jp/sustainability/credo/",
-      "company_ids": [
-        "C0354"
-      ],
-      "companies": [
-        "株式会社ＫＳＫ"
-      ],
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.kepco.co.jp/corporate/policy/philosophy/index.html",
@@ -447,7 +447,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.tepco.co.jp/about/ir/library/annual_report/pdf/202510tougou10-j.pdf",
@@ -461,35 +461,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
-    },
-    {
-      "url": "https://www.river-ele.co.jp/ja/company/philosophy/",
-      "company_ids": [
-        "C0646"
-      ],
-      "companies": [
-        "リバーエレテック株式会社"
-      ],
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
-    },
-    {
-      "url": "https://www.river-ele.co.jp/ja/company/about-river/",
-      "company_ids": [
-        "C0646"
-      ],
-      "companies": [
-        "リバーエレテック株式会社"
-      ],
-      "status": "拒否",
-      "http_status": 403,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.gsx.co.jp/about/",
@@ -503,7 +475,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.meiwajisyo.co.jp/corp/company/vision/",
@@ -517,7 +489,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     {
       "url": "https://www.meiwajisyo.co.jp/corp/sustainability/imgs/pdf/page2025.pdf",
@@ -531,7 +503,21 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.belluna.co.jp/company/policy/",
+      "company_ids": [
+        "C0721"
+      ],
+      "companies": [
+        "株式会社ベルーナ"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
     },
     {
       "url": "https://faithnetwork.co.jp/company/",
@@ -545,7 +531,119 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.cynd.co.jp/about/",
+      "company_ids": [
+        "C0822"
+      ],
+      "companies": [
+        "株式会社サインド"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.jkhd.co.jp/corporate/philosophy/",
+      "company_ids": [
+        "C0843"
+      ],
+      "companies": [
+        "ＪＫホールディングス株式会社"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.yg-hotman.com/company/philosophy.php",
+      "company_ids": [
+        "C0844"
+      ],
+      "companies": [
+        "株式会社ホットマン"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.tokyometro.jp/corporate/profile/vision/index.html",
+      "company_ids": [
+        "C0916"
+      ],
+      "companies": [
+        "東京地下鉄株式会社"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.as-1.co.jp/company/vision/",
+      "company_ids": [
+        "C0920"
+      ],
+      "companies": [
+        "アズワン株式会社"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.edion.co.jp/corporate/philosophy/",
+      "company_ids": [
+        "C0928"
+      ],
+      "companies": [
+        "株式会社エディオン"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.terumo.co.jp/about/group-identity",
+      "company_ids": [
+        "C0933"
+      ],
+      "companies": [
+        "テルモ株式会社"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
+    },
+    {
+      "url": "https://www.yellowhat.jp/corp/sustainability/approach_to_sustainability.html",
+      "company_ids": [
+        "C0934"
+      ],
+      "companies": [
+        "株式会社イエローハット"
+      ],
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-07"
     }
   ]
 }
